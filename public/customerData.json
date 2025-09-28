@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1002,
+    "title": "Payment Failed - Card Declined",
+    "description": "Customer attempted to pay using Visa ending 1234 but the payment keeps failing despite sufficient balance.",
+    "customer": "Sarah Johnson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/16/2024"
+  },
+  {
+    "id": 1006,
+    "title": "Refund Not Processed",
+    "description": "Customer requested a refund two weeks ago but has not received the amount yet.",
+    "customer": "Sophia Taylor",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/20/2024"
+  },
+  {
+    "id": 1007,
+    "title": "Order Delayed - Shipping Issue",
+    "description": "Customer reported a delay in order delivery due to a shipping error.",
+    "customer": "Michael Brown",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/21/2024"
+  },
+  {
+    "id": 1008,
+    "title": "Refund Request - Wrong Item",
+    "description": "Customer received the wrong item and requested a refund.",
+    "customer": "Emily Davis",
+    "priority": "HIGH PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/22/2024"
+  },
+  {
+    "id": 1009,
+    "title": "Account Access Issue",
+    "description": "Customer unable to log in due to forgotten password.",
+    "customer": "David Wilson",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "1/23/2024"
+  },
+  {
+    "id": 1010,
+    "title": "Payment Failed - Insufficient Funds",
+    "description": "Customer's payment failed due to insufficient funds on Mastercard ending 5678.",
+    "customer": "Lisa Anderson",
+    "priority": "HIGH PRIORITY",
+    "status": "Closed",
+    "createdAt": "1/24/2024"
+  },
+  {
+    "id": 1011,
+    "title": "Product Defect Reported",
+    "description": "Customer reported a defect in the latest product batch.",
+    "customer": "James Taylor",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/25/2024"
+  },
+  {
+    "id": 1012,
+    "title": "Delivery Not Received",
+    "description": "Customer claims delivery was not received as scheduled.",
+    "customer": "Rachel White",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/26/2024"
+  },
+  {
+    "id": 1013,
+    "title": "Billing Dispute",
+    "description": "Customer disputes a charge on their latest invoice.",
+    "customer": "Thomas Lee",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "1/27/2024"
+  },
+  {
+    "id": 1014,
+    "title": "Payment Failed - Expired Card",
+    "description": "Customer's payment failed due to an expired Visa card ending 9012.",
+    "customer": "Karen Martinez",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Closed",
+    "createdAt": "1/28/2024"
+  },
+  {
+    "id": 1015,
+    "title": "Subscription Renewal Failed",
+    "description": "Customer's subscription renewal failed due to card decline.",
+    "customer": "Christopher Garcia",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/29/2024"
+  },
+  {
+    "id": 1016,
+    "title": "Support Request - Technical Issue",
+    "description": "Customer needs assistance with a technical issue on the platform.",
+    "customer": "Patricia Rodriguez",
+    "priority": "LOW PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/30/2024"
+  },
+  {
+    "id": 1017,
+    "title": "Order Cancellation Request",
+    "description": "Customer requested cancellation of an ongoing order.",
+    "customer": "Daniel Lopez",
+    "priority": "HIGH PRIORITY",
+    "status": "Closed",
+    "createdAt": "1/31/2024"
+  },
+  {
+    "id": 1018,
+    "title": "Product Return Request",
+    "description": "Customer wants to return a product due to dissatisfaction.",
+    "customer": "Nancy Young",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "2/1/2024"
+  },
+  {
+    "id": 1019,
+    "title": "Email Notification Issue",
+    "description": "Customer not receiving order confirmation emails.",
+    "customer": "Robert King",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "2/2/2024"
+  },
+  {
+    "id": 1020,
+    "title": "Payment Failed - Bank Error",
+    "description": "Customer's payment failed due to a bank processing error.",
+    "customer": "Susan Scott",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2/3/2024"
+  },
+  {
+    "id": 1021,
+    "title": "Account Deletion Request",
+    "description": "Customer requested deletion of their account.",
+    "customer": "Paul Green",
+    "priority": "LOW PRIORITY",
+    "status": "Closed",
+    "createdAt": "2/4/2024"
+  },
+  {
+    "id": 1022,
+    "title": "Shipping Cost Dispute",
+    "description": "Customer disputes the shipping cost charged on their order.",
+    "customer": "Linda Adams",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "2/5/2024"
+  },
+  {
+    "id": 1023,
+    "title": "Product Unavailable",
+    "description": "Customer ordered a product that is currently out of stock.",
+    "customer": "Mark Baker",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2/6/2024"
+  },
+  {
+    "id": 1024,
+    "title": "Login Security Concern",
+    "description": "Customer reported suspicious login activity on their account.",
+    "customer": "Betty Hill",
+    "priority": "HIGH PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "2/7/2024"
+  }
+]
